@@ -1,0 +1,22 @@
+<div class="portfolio-container">
+    <h1>{{portfolio.studentName}}'s Portfolio</h1>
+
+    <section class="achievements">
+        <h2>Achievements</h2>
+        {{#if portfolio.achievements}}
+            <ul>
+                {{#each portfolio.achievements}}
+                    <li>
+                        <h3>{{this.title}}</h3>
+                        <p>{{this.description}}</p>
+                        {{#if this.link}}
+                            <a href="{{this.link}}" target="_blank">View Project</a>
+                        {{/if}}
+                    </li>
+                {{/each}}
+            </ul>
+        {{else}}
+            <p>No achievements listed yet.</p>
+        {{/if}}
+    </section>
+</div>

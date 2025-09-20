@@ -1,0 +1,16 @@
+<h1>Create a Student Portfolio</h1>
+<form action="/generate-portfolio" method="POST">
+    <label for="studentName">Student Name:</label>
+    <input type="text" id="studentName" name="studentName" required>
+
+    <h3>Achievements</h3>
+    <label for="achievements[0][title]">Achievement Title:</label>
+    <input type="text" id="achievements[0][title]" name="achievements[0][title]">
+
+    <button type="submit">Generate Portfolio</button>
+</form>
+
+{{#if link}}
+    <p class="success-message">{{message}}</p>
+    <p>Your portfolio is ready! Share this link: <a href="{{link}}">{{link}}</a></p>
+{{/if}}
